@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" width="360" height="160">
+  <defs>
+    <pattern id="glass" width="19" height="40" patternUnits="userSpaceOnUse">
+      <path fill="#275568" d="M0 0h17v40H0z"/>
+      <path fill="#427584" d="M0 30 17 7v13L0 40z"/>
+    </pattern>
+  </defs>
+  <path fill="#e1ebe8" d="M0 0h360v160H0z"/>
+  <circle cx="79" cy="56" r="32" fill="#eab766"/>
+  <path fill="#a4c3c1" d="M0 77q39 0 81 13t114-15l165-21v63H0z"/>
+  <path fill="#65969c" d="M0 97h360v63H0z"/>
+  <path stroke="#f6e5be" stroke-width="2" d="M49 101h67m-54 6h35m-60 7h46m-19 8h35m-24 8h15"/>
+  <path fill="#244d58" d="M0 132q68 14 153-15l207-12v55H0z"/>
+  <path fill="#fff7e4" d="M126 77h198v53H126zM168 36h135v46H168z"/>
+  <path fill="#c58d55" d="M261 36h42v44h-42zM279 82h45v48h-45z"/>
+  <path fill="url(#glass)" d="M180 43h72v30h-72zM142 91h119v38H142z"/>
+  <path fill="#142f40" d="M155 31h156v6H155zM112 76h221v7H112zM110 129h229v5H110z"/>
+  <path stroke="#f1d09a" stroke-width="3" d="M113 137h102m-121 6h106m-126 7h110"/>
+  <path fill="#123943" d="M312 147q-3-74 15-107 21 67 10 91 10-43 19-51l8 80H0v-8l42 3q-18-57-7-90 21 31 19 81l31 14h149z"/>
+</svg>

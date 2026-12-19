@@ -1,0 +1,1 @@
+Gerçek fotoğrafların ORİJİNALLERİ çevrimdışı ortamda indirilemedi. Kullanıcının web sitesi ekranından 2 fotoğraf kırpması /DUSUK_COZUNURLUK_REFERANS_FOTOLARI/ klasöründedir. Geri kalan 19 Wikimedia Commons dosyası internetli Codex ortamında fotograflari_indir.py ile kaynak ve lisans doğrulamasından sonra indirilebilir.

@@ -1,0 +1,13 @@
+project_id = "sinerji-group"
+[api]
+port = 54321
+schemas = ["public"]
+[db]
+port = 54322
+major_version = 16
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+[auth]
+site_url = "http://localhost:3000"
+enable_signup = false

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 420" role="img" aria-label="Sinop nokulu, gerçek yemek fotoğrafı değildir, dekoratif lezzet kartı">
+ <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#F9F7F2"/><stop offset="1" stop-color="#EFE8DC"/></linearGradient></defs>
+ <rect width="740" height="420" rx="24" fill="url(#b)" stroke="#D5BC90" stroke-width="2"/>
+ <circle cx="590" cy="172" r="107" fill="#FFFFFF" stroke="#D5BC90" stroke-width="8"/><circle cx="590" cy="172" r="76" fill="#EFE8DC" stroke="#BDA276" stroke-width="3"/>
+ <path d="M534 172 Q562 117 591 172 T650 166" fill="none" stroke="#C59E6A" stroke-width="10" stroke-linecap="round"/>
+ <path d="M530 196 Q569 150 602 202 T651 192" fill="none" stroke="#8B744D" stroke-width="7" stroke-linecap="round"/>
+ <path d="M54 74 h70" stroke="#C5A36B" stroke-width="5"/>
+ <text x="52" y="120" font-family="Arial,sans-serif" font-size="20" letter-spacing="3" fill="#9B7949">SİNOP MUTFAĞI</text>
+ <text x="50" y="224" font-family="Georgia,serif" font-size="47" fill="#092537">Sinop nokulu</text>
+ <text x="53" y="283" font-family="Arial,sans-serif" font-size="23" fill="#4B5B62">Sinop geneli</text>
+ <text x="53" y="373" font-family="Arial,sans-serif" font-size="16" fill="#887555">DEKORATİF İLLÜSTRASYON — GERÇEK FOTOĞRAF DEĞİL</text></svg>

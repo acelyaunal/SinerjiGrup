@@ -1,0 +1,86 @@
+.consultation-hero.sg-architecture-hero > .consultation-hero-inner {
+  align-items: center;
+  gap: clamp(1rem, 4vw, 4rem);
+  padding-block: clamp(1.8rem, 3.25vw, 3.2rem);
+}
+.consultation-hero h1 { font-size: clamp(2.45rem, 1.6rem + 2.55vw, 4rem); }
+.consultation-headline {
+  margin-block-end: 0.45rem;
+  color: var(--sg-on-dark);
+  font: 600 clamp(1.55rem, 2.5vw, 2.2rem)/1.12 var(--sg-font-heading);
+}
+.consultation-layout {
+  display: grid;
+  align-items: start;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  padding-block: clamp(1.5rem, 3vw, 3.5rem);
+}
+.consultation-overview, .consultation-overview section, .consultation-panel { display: grid; gap: 0.8rem; min-width: 0; }
+.consultation-overview h2, .consultation-panel h2 { font-size: clamp(1.8rem, 3vw, 2.65rem); }
+.consultation-overview section:first-child h2::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-block-start: 0.5rem;
+  background: var(--sg-gold-400);
+}
+.consultation-steps { display: grid; gap: 1rem; margin-block: 0.35rem; padding: 0; list-style: none; }
+.consultation-steps li { position: relative; display: grid; gap: 0.25rem; justify-items: start; min-width: 0; }
+.consultation-steps strong, .consultation-contact dt { color: var(--sg-primary); }
+.consultation-steps p { max-width: 24ch; font-size: 0.9rem; }
+.consultation-icon {
+  display: inline-grid;
+  width: 2.75rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: 0.65rem;
+  background: var(--sg-surface-warm);
+  color: #845c1d;
+}
+.consultation-steps .consultation-icon { width: 3.25rem; margin-block-end: 0.3rem; }
+.consultation-contact { border-block-start: 1px solid var(--sg-border); padding-block-start: 1rem; }
+.consultation-contact h2 { font-size: clamp(1.55rem, 2.2vw, 2rem); }
+.consultation-contact dl { display: flex; flex-wrap: wrap; gap: 0.85rem 1.25rem; margin: 0; min-width: 0; }
+.consultation-contact dl > div { position: relative; min-width: 0; padding-inline-start: 3.35rem; min-height: 2.75rem; }
+.consultation-contact dt { font-weight: 750; }
+.consultation-contact dd { margin: 0; font-size: 0.84rem; overflow-wrap: anywhere; }
+.consultation-contact a { text-decoration: underline; text-underline-offset: 0.15em; }
+.consultation-contact .consultation-icon { position: absolute; inset: 0 auto auto 0; }
+.consultation-panel {
+  border: 1px solid var(--sg-gold-400);
+  border-radius: 0.85rem;
+  padding: clamp(1rem, 2.1vw, 2rem);
+  background: linear-gradient(155deg, var(--sg-white), var(--sg-surface-warm));
+}
+.consultation-panel .home-consultation-form,
+.consultation-panel .home-consultation-form form,
+.consultation-panel .home-draft { display: grid; gap: 0.9rem; min-width: 0; }
+.consultation-panel .home-consultation-form .sg-field { width: 100%; }
+.consultation-panel .home-consultation-form button { justify-self: start; }
+.consultation-panel .home-consultation-form [role="status"]:empty { display: none; }
+.consultation-character-count { justify-self: end; margin-block-start: -0.65rem; font-size: 0.8rem; }
+.consultation-band { background: var(--sg-navy-950); color: var(--sg-on-dark); border-block-end: 1px solid var(--sg-on-dark-border); }
+.consultation-band ul { display: grid; gap: 1rem; list-style: none; padding: 1.2rem 0; margin: 0; }
+.consultation-band li { display: flex; align-items: center; gap: 1rem; }
+.consultation-band svg { color: var(--sg-gold-300); width: 1.85rem; height: 1.85rem; flex: none; }
+.consultation-band p { font-size: 0.88rem; color: var(--sg-on-dark-muted); }
+
+@media (min-width: 40rem) {
+  .consultation-steps, .consultation-band ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .consultation-steps li { justify-items: center; text-align: center; }
+  .consultation-steps li:not(:last-child)::after {
+    content: "→" / "";
+    position: absolute;
+    inset: 0.45rem -0.9rem auto auto;
+    color: #845c1d;
+    font-size: 1.55rem;
+  }
+  .consultation-band li + li { border-inline-start: 1px solid var(--sg-on-dark-border); padding-inline-start: clamp(0.75rem, 3vw, 2.5rem); }
+}
+
+@media (min-width: 60rem) {
+  .consultation-hero-inner { grid-template-columns: minmax(0, auto) minmax(0, 1fr); }
+  .consultation-hero-inner > div { border-inline-start: 1px solid var(--sg-on-dark-border); padding-inline-start: clamp(1rem, 4vw, 4rem); }
+  .consultation-layout { grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr); }
+}

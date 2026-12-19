@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #ffffff;
+  --color-foreground: #252a2e;
+  --color-muted: #535d63;
+  --color-accent: #cba66a;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+body {
+  @apply bg-surface text-foreground antialiased;
+}

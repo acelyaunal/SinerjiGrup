@@ -1,0 +1,87 @@
+.team-profile-aside, .team-profile-content, .team-profile-content section { display: grid; gap: 0.85rem; align-content: start; }
+
+.team-profile-aside a:not(.sg-button) { text-decoration: underline; text-underline-offset: 0.2em; }
+.team-portrait { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; max-width: 30rem; height: auto; }
+.team-profile-content section + section { border-block-start: 1px solid var(--sg-border); padding-block-start: 1rem; }
+
+.team-timeline { display: grid; gap: 0.65rem; padding: 0; margin: 0; list-style: none; }
+.team-timeline li { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: baseline; gap: 0.75rem; }
+.team-timeline time { color: var(--sg-primary); font-weight: 800; font-variant-numeric: tabular-nums; }
+.team-page .corporate-hero .sg-heading { font-size: clamp(2.2rem, 1.55rem + 2.2vw, 3.75rem); line-height: 1.04; }
+
+.team-page .team-profile-aside .team-portrait { max-width: 17rem; aspect-ratio: auto; object-fit: contain; }
+.team-email { overflow-wrap: anywhere; }
+.team-career { margin: 0; padding: 0; list-style: none; }
+.team-career li { border-inline-start: 2px solid var(--sg-accent); padding: 0.35rem 0.85rem; }
+.team-career li + li { margin-block-start: 0.4rem; }
+
+.founder-page { --sg-container-max: 100rem; background: var(--sg-white); }
+.founder-hero { position: relative; isolation: isolate; overflow: hidden; }
+.founder-hero-background { position: absolute; inset: 0; z-index: -2; }
+.founder-hero-background :is(picture, img) { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 61%; }
+.founder-hero::before { position: absolute; inset: 0; z-index: -1; content: ""; background: linear-gradient(90deg, var(--sg-navy-950) 19%, rgb(5 29 42 / 86%) 57%, rgb(5 29 42 / 53%)); }
+.founder-hero-layout { display: grid; align-items: end; gap: 0.85rem 2rem; }
+.founder-hero-copy { display: grid; align-self: center; min-width: 0; gap: 0.8rem; padding-block: clamp(1rem, 2.5vw, 2.3rem); }
+.founder-hero-heading { border-inline-start: 3px solid var(--sg-gold-300); padding-inline-start: clamp(0.7rem, 1.5vw, 1.3rem); }
+.founder-hero h1 { font-size: clamp(2.35rem, 4.6vw, 4.5rem); line-height: 0.96; }
+.founder-hero-heading > p { margin-block-start: 0.2rem; color: var(--sg-gold-300); font: italic 650 clamp(1.3rem, 2.35vw, 2rem)/1.12 var(--sg-font-heading); }
+.founder-hero-copy .sg-text { max-width: 43ch; }
+.founder-photo-credit { font-size: 0.68rem; color: var(--sg-on-dark-muted); }
+.founder-photo-credit a { text-decoration: underline; }
+.founder-hero-portrait { position: relative; isolation: isolate; justify-self: center; width: min(68vw, 19rem); }
+.founder-hero-portrait::before { position: absolute; inset: 8% -3% 4% 9%; z-index: -1; transform: skew(-8deg, -6deg); border: 1px solid var(--sg-gold-300); content: ""; }
+.founder-hero-portrait img { display: block; width: 100%; height: auto; border-radius: 0.65rem 0.65rem 0 0; }
+.founder-body { padding-block: 0.65rem clamp(1rem, 3vw, 2.75rem); }
+.founder-nav { margin-block-end: clamp(0.8rem, 1.6vw, 1.5rem); }
+.founder-page .team-profile-content { border: 0; padding: 0; background: transparent; }
+.founder-page .team-profile-content section { width: 100%; min-width: 0; padding: clamp(0.8rem, 1.65vw, 1.6rem); border: 1px solid var(--sg-border); border-radius: 0.75rem; background: var(--sg-white); }
+.founder-page .team-profile-content section > h2 { border-inline-start: 3px solid var(--sg-gold-400); padding-inline-start: 0.75rem; line-height: 1.05; }
+.founder-page .team-profile-content .sg-text { color: var(--sg-text); }
+.founder-page .team-career { position: relative; display: grid; margin-inline-start: 0.65rem; padding-inline-start: 1rem; }
+.founder-page .team-career::before { position: absolute; inset: 0.8rem auto 0.8rem 0; width: 1px; background: var(--sg-gold-400); content: ""; }
+.founder-page .team-career li { position: relative; display: grid; align-items: start; grid-template-columns: minmax(4.5rem, 9rem) minmax(0, 1fr); gap: 0.5rem; padding: 0.35rem 0; border: 0; border-block-end: 1px solid var(--sg-border); margin: 0; font-size: 0.88rem; }
+.founder-page .team-career li:last-child { border-block-end: 0; }
+.founder-page .team-career li::before { position: absolute; inset: 0.65rem auto auto -1.27rem; width: 0.55rem; aspect-ratio: 1; border: 2px solid var(--sg-gold-500); border-radius: 50%; background: white; content: ""; }
+.team-career-period { padding: 0.15rem 0.4rem; border-radius: 0.35rem; background: color-mix(in srgb, var(--sg-gold-300) 28%, white); text-align: center; font-size: 0.78rem; font-weight: 700; }
+.founder-page :is(.founder-specialties,.founder-education,.founder-credentials) { display: grid; gap: 0.35rem; list-style: none; padding: 0; margin: 0; width: 100%; }
+.founder-specialties { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.founder-page :is(.founder-specialties,.founder-education,.founder-credentials) li { display: flex; align-items: center; gap: 0.55rem; font-size: 0.85rem; }
+.founder-specialties li { padding: 0.45rem; background: var(--sg-surface-warm); border-radius: 0.4rem; }
+.founder-education li + li, .founder-credentials li { border-block-start: 1px solid var(--sg-border); padding-block: 0.45rem; }
+.founder-education li > span > span { display: block; }
+.founder-page :is(.founder-specialties,.founder-education,.founder-credentials,.team-profile-aside a) svg { color: #845c1d; flex: none; width: 1.15rem; }
+.founder-page .team-profile-aside { width: 100%; gap: 0.55rem; border-radius: 0.75rem; background: linear-gradient(var(--sg-surface-warm), var(--sg-white)); }
+.founder-page .team-profile-aside .team-portrait { max-width: none; border-radius: 0.55rem; }
+.founder-aside-title { display: grid; width: 100%; justify-items: center; text-align: center; gap: 0.35rem; margin-block: 0.3rem 0.65rem; }
+.founder-aside-title p { border: 1px solid var(--sg-accent); padding: 0.2rem 0.65rem; border-radius: 0.35rem; font-size: 0.85rem; }
+.founder-page .team-profile-aside a:not(.sg-button) { display: flex; align-items: center; gap: 0.45rem; font-size: 0.87rem; min-height: 2rem; }
+.founder-linkedin { font-weight: 850; font-size: 1.1rem; color: #845c1d; width: 1.15rem; }
+.founder-page .sg-button.founder-gold { border-color: var(--sg-gold-400); background: linear-gradient(var(--sg-gold-300), var(--sg-gold-400)); color: var(--sg-navy-950); border-radius: 0.5rem; }
+.founder-page .sg-button.founder-gold:hover { background: var(--sg-gold-300); }
+.founder-page .team-profile-aside .founder-gold { width: 100%; justify-content: space-between; margin-block-start: 0.55rem; }
+@media (min-width: 48rem) {
+  .founder-hero-layout { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
+  .founder-hero-portrait { justify-self: end; width: min(31vw, 21rem); }
+  .founder-hero-background { inset-inline-start: 20%; mask-image: linear-gradient(90deg, transparent, black 35%); }
+  .founder-page .team-profile-layout { grid-template-columns: minmax(0, 2.35fr) minmax(0, 1fr); }
+}
+@media (min-width: 64rem) {
+  .founder-page .team-profile-content { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .founder-page .team-profile-content > section:not(.founder-half-panel) { grid-column: 1 / -1; }
+}
+
+.team-profile-monogram {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 8rem;
+  border: 1px solid var(--sg-accent);
+  border-radius: 0.55rem;
+  background: var(--sg-navy-950);
+  color: var(--sg-gold-300);
+  font: 650 clamp(2.3rem, 4vw, 3.7rem)/1 var(--sg-font-heading);
+}
+.founder-hero-layout:not(:has(.founder-hero-portrait)) { grid-template-columns: minmax(0, 1fr); }
+
+.founder-hero-portrait[data-original-portrait] { max-width: 204px; }
+.founder-page .team-profile-aside .team-portrait[data-original-portrait] { max-width: 204px; justify-self: center; }

@@ -1,0 +1,16 @@
+# Uygulama güvenliği ve KVKK denetimi
+
+| Öncelik | Bulgular ve durum |
+| --- | --- |
+| Kritik | Kamuya ilan yayını resmî EİDS doğrulaması, şirket yetkileri ve yayın değerlendirmesi bekliyor. Uygulama ve SQL yayın kapısı kapalı. |
+| Yüksek | Üretim hizmetleri yapılandırılmadığı için gerçek Auth, MFA, ağ eşiği, medya yükleme ve yedek geri dönüşü doğrulanamadı. Yayın koşulu olarak açık. |
+| Yüksek | Genel yanıtların tarayıcı koruması eksikti. CSP, frame koruması, nosniff, referrer ve izin başlıkları eklendi. Üretim CSP eval’ı engelliyor. Next.js inline açılış/betik ve stil gereksinimi nedeniyle inline izinleri var. Nonce veya hash’e geçiş ayrı cache ve streaming ölçümü gerektiriyor. |
+| Orta | Gizlilik ve başvuru sayfaları için sürümlü onay alanları, mevcut CRM aydınlatma metni bağlantısı ve incelenmemiş içerik için yayın bekleme durumu eklendi. Şirketin yasal metni ve güvenli başvuru kanalının onayı bekleniyor. |
+| Orta | Bağımlılık ve gizli bilgi denetimi noktasal. `npm audit` üretim dahil kilitli paketlerde 0 eşleşen danışman bildirdi. Yerel kaynak taramasında hedeflenen anahtar biçimleri görülmedi. Git geçmişi ve üretim ortamı mevcut değildi. |
+| Düşük | QA raporundaki otomasyon, gerçek cihaz ve yardımcı teknoloji manuel denetimi gerektirir. |
+
+Kod ve yerel SQL incelemesi sınırları kapsadı. Rol/satır yetkisi RPC ve RLS ile doğrulanıyor. CRM ve personel istekleri müşteri verisini genel cache’e almıyor. İmzalı CRM işlemleri sürüm, hız sınırı ve tekrar kontrollerini kullanıyor. Medya yükleme doğrulanmış origin, rol, kayıt yetkisi, dosya boyutu ve görüntü dönüşümü kullanıyor. Dolu galerilerde istek sağlayıcıya ulaşmadan geri çevrilir, son kayıt limiti işlemsel kilitle korunur. Next Server Actions aynı origin eşleşmesine dayanıyor. Genel metin React tarafından kaçar, JSON-LD HTML kırıcı karakteri kodlar, SQL RPC parametreli sorgu kullanır. CDN/WAF ve SMTP testleri izinli preview hesabında tekrarlanmalı.
+
+**KVKK iş akışı.** Kişisel veri aydınlatması veri toplama öncesinde görünmeli. Pazarlama tercihi ayrı ve varsayılan kapalı. Talepleri yetkili, onaylı kanaldan alın ve kimliği bağımsız doğrulayın. Başvuru zamanı ve yanıt süresi kaydedilsin. Silme, durdurma ve hukuki bekletme yetkilisi belirlenmeli. Tarih, sistem ve yedek kapsamı hukukça onaylanmalı. Mesaj taslağı formu hidrasyon öncesi gönderime kapalıdır ve POST kullanır. Zorunlu olmayan takip kodu etkin değil. Bu denetim hukuki uygunluk onayı yerine geçmez. [KVKK çerez rehberi](https://kvkk.gov.tr/SharedFolderServer/CMSFiles/fb193dbb-b159-4221-8a7b-3addc083d33f.pdf) · [KVKK imha yönetmeliği](https://www.kvkk.gov.tr/Icerik/5441/KISISEL-VERILERIN-SILINMESI-YOK-EDILMESI-VEYA-ANONIM-HALE-GETIRILMESI-HAKKINDA-YONETMELIK)
+
+**EİDS.** Bakanlığın 22 Ağustos 2026 açıklaması, kimlik ve yetki doğrulama zorunluluğunu elektronik ortamda verilen tüm taşınmaz ilanları için geçerli sayıyor. Bu sitenin işletme modeli, resmî entegrasyon, yetki belgesi ve sözleşmeler şirket ve hukuk ekibi tarafından ayrıntılı doğrulanmalı. İlan yayımlama yasağı teknik olarak korunuyor. [Ticaret Bakanlığı güncel açıklaması](https://dabm.ticaret.gov.tr/haberler/ticaret-bakanligi-sosyal-medyadaki-sahte-ilanlara-gecit-vermiyor-eids-kurallarina-aykiri-paylasimlara-karsi-yaptirimlar-kararlilikla-uygulanuyor) · [EİDS](https://eids.ticaret.gov.tr/)

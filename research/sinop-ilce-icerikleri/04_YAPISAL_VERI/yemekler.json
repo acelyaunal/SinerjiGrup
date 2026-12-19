@@ -1,0 +1,123 @@
+[
+  {
+    "id": "sinop-mantisi",
+    "name": "Sinop mantısı",
+    "scope": "Sinop geneli",
+    "details": "Sinop mutfağında tanınan, cevizli sunumu ile bilinen mantı. Özgün görseli ve Sinop bağlantısı Wikimedia Commons’ta da belgelenmiştir; yapım/sunum işletmeye göre değişebilir.",
+    "category": "Hamur işi",
+    "sources": [
+      "sinop_mutfak"
+    ]
+  },
+  {
+    "id": "nokul",
+    "name": "Sinop nokulu",
+    "scope": "Sinop geneli",
+    "details": "Cevizli, üzümlü veya farklı iç malzemeli olarak yapılan yöresel hamur işi. Bölgenin farklı kesimlerinde çeşitleri bulunur.",
+    "category": "Hamur işi",
+    "sources": [
+      "sinop_mutfak"
+    ]
+  },
+  {
+    "id": "icli-tava",
+    "name": "İçli tava",
+    "scope": "Sinop geneli; özellikle kıyı mutfağı",
+    "details": "Valilik tarafından Sinop’un bilinen balık yemeklerinden biri olarak tanıtılır; özellikle hamsiyle ilişkilendirilir.",
+    "category": "Balık",
+    "sources": [
+      "sinop_mutfak"
+    ]
+  },
+  {
+    "id": "boyabat-sirik-kebabi",
+    "name": "Boyabat sırık kebabı",
+    "scope": "Boyabat’a özgü / coğrafi işaretli",
+    "details": "Boyabat Ticaret ve Sanayi Odası tarafından tescil ettirilen, bölgeyle doğrudan ilişkili et yemeği; TÜRKPATENT tescil no 549 (28.09.2020).",
+    "category": "Et",
+    "sources": [
+      "boyabat_kebap",
+      "sinop_mutfak"
+    ]
+  },
+  {
+    "id": "katlama",
+    "name": "Katlama",
+    "scope": "Sinop geneli",
+    "details": "Yöresel hamur işlerinden biridir; mahallî tarifler farklılık gösterebilir.",
+    "category": "Hamur işi",
+    "sources": [
+      "sinop_mutfak"
+    ]
+  },
+  {
+    "id": "ici-etli-hamur",
+    "name": "İçi etli hamur",
+    "scope": "Sinop geneli",
+    "details": "Valiliğin Sinop yöresel mutfağı listesinde yer alan etli hamur işi.",
+    "category": "Hamur işi",
+    "sources": [
+      "sinop_mutfak"
+    ]
+  },
+  {
+    "id": "zilbit-boregi",
+    "name": "Zılbıt böreği",
+    "scope": "Sinop geneli",
+    "details": "Yörede zılbıt olarak bilinen otla yapılan börek çeşidi.",
+    "category": "Ot / börek",
+    "sources": [
+      "sinop_mutfak"
+    ]
+  },
+  {
+    "id": "mamalika",
+    "name": "Kaşık çıkartması (mamalika)",
+    "scope": "Sinop geneli",
+    "details": "Mısır unu temelli geleneksel Karadeniz hazırlıklarıyla ilişkili yöresel yemek.",
+    "category": "Mısır",
+    "sources": [
+      "sinop_mutfak"
+    ]
+  },
+  {
+    "id": "hasuda",
+    "name": "Hasuda",
+    "scope": "Sinop geneli",
+    "details": "Yöre mutfağında adı geçen geleneksel tatlılardan.",
+    "category": "Tatlı",
+    "sources": [
+      "sinop_mutfak"
+    ]
+  },
+  {
+    "id": "taktak-helvasi",
+    "name": "Taktak helvası ve ezmesi",
+    "scope": "Sinop geneli",
+    "details": "Sinop Valiliği yöresel tatlar listesinde yer alır.",
+    "category": "Tatlı",
+    "sources": [
+      "sinop_mutfak"
+    ]
+  },
+  {
+    "id": "sinop-kestanesi",
+    "name": "Sinop kestanesi",
+    "scope": "Sinop geneli / mevsimlik ürün",
+    "details": "Bölgeyle özdeşleşen mevsimlik kestane; yöresel gıda tanıtımında kullanılabilir.",
+    "category": "Yerel ürün",
+    "sources": [
+      "sinop_mutfak"
+    ]
+  },
+  {
+    "id": "karadeniz-balik",
+    "name": "Karadeniz balıkları",
+    "scope": "Kıyı ilçelerinde ortak mutfak",
+    "details": "Balık mevsimi ve av durumuna göre değişen balık yemekleri; tüm kıyı ilçelerine ayrı tescilli bir yerel yemek gibi yazılmamalı.",
+    "category": "Deniz ürünleri",
+    "sources": [
+      "sinop_mutfak"
+    ]
+  }
+]
