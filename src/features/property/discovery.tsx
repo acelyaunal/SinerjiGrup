@@ -81,7 +81,7 @@ export async function Discovery({ query, collection }: { query: Query; collectio
           <div className="property-result-heading">
             <Heading id="results-heading" size="title">Arama sonuçları</Heading>
             <p>{result.total} ilan bulundu</p>
-            {result.items.some(property => property.origin === "intake") && <p className="property-catalog-preview">Yerel önizleme · Yayın onayı bekliyor</p>}
+            {result.items.some(property => property.origin === "intake") && <p className="property-catalog-preview">Portföy önizlemesi · Yayın onayı bekliyor</p>}
           </div>
           <div className="property-result-tools"><SelectionsLinks />
             {!criteria.secim && <>

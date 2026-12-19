@@ -2,6 +2,12 @@
 
 Sinop odaklı kurumsal platformun başlangıç projesi. Kök sayfa Türkçe kurumsal ana sayfayı, portföy aramasını ve bölge rehberlerini sunar. Marka ve yayın onayı tamamlanana kadar arama indeksine kapalıdır.
 
+## [İlanlar ve fotoğraf galerileri](data/ilanlar/README.md)
+
+İlanlara GitHub üzerinden yukarıdaki bağlantıyla ulaşabilirsiniz. Projeyi Supabase ayarları olmadan çalıştırdığınızda önizleme [Gayrimenkul](http://localhost:3000/gayrimenkul) sayfasında açılır. Tüm ilanları görmek için sayfalama bağlantılarını kullanın. Ana sayfada yalnızca öne çıkanlar gösterilir.
+
+Supabase yapılandırıldığında veritabanındaki yayınlar kullanılır. `SEO_INDEXING=true` iken dosyadaki taslaklar gösterilmez. Galeri dizinini güncellemek için `node scripts/listing-index.mts` çalıştırın.
+
 ## Yerel kurulum
 
 Node.js 22.18 veya üzeri bir 22.x sürümü ve npm kullan.

@@ -44,7 +44,7 @@ Kadro profilleri için mevcut editoryal taslaklar, yetki ve denetim kaydı yenid
 
 İlan videoları mevcut `media` ve `property_images` kayıtlarını yeniden kullanır. MP4 yüklemesi özel ImageKit alanında saklanır. Kayıt sırasında taslak durumu ve danışman yetkisi veritabanında yeniden denetlenir. İlan yayını için mevcut onay akışı geçerlidir.
 
-Yerel ilan incelemesi mevcut portföy kartlarını, filtreleri ve detay rotasını kullanır. Taslak verisi ve özel yerel görseller yalnızca localhost geliştirme modunda sunulur. Üretimde mevcut Supabase yayın akışı kullanılır.
+Yerel ilan incelemesi mevcut portföy kartlarını, filtreleri ve detay rotasını kullanır. İlan görselleri özel GitHub deposunda data/ilanlar altında sürümlenir. Supabase yapılandırılmamış ve SEO_INDEXING açık olmayan kurulumlarda taslaklar geliştirme ve üretim derlemesinde önizlenebilir. Bu kurulumlara erişimi olan herkes taslakları görebilir. Supabase bağlıysa mevcut yayın akışı kullanılır. Görsel rotası yalnızca katalogdaki galeri kayıtlarını sunar.
 
 Genel ve personel ekranlarının temel renk, tipografi, boşluk ve kontrol ölçüleri tasarım sistemi token’larından gelir. Koyu iç sayfa başlık yüzeyi ve genel site altbilgisi ortaktır. Ana sayfa fotoğraf yerleşimi ve veri yoğun yönetim ekranlarının işlevsel düzenleri kendi bileşenlerinde tutulur.
 

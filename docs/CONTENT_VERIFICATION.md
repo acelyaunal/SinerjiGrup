@@ -148,3 +148,7 @@ Gizlilik bildirimi, kişisel veri aydınlatması, çerez ve tarayıcı depolama 
 [Sinop Belediyesi mahalle dizini](https://www.sinop.bel.tr/mahallelerimiz/) Gelincik ve Kefevi adlarını doğruluyor. Gelincik’te [Fatih İlkokulu](https://sinopfatihilkokulu.meb.k12.tr/tema/iletisim.php), Kefevi’de [Sinop Müze Müdürlüğü](https://kvmgm.ktb.gov.tr/TR-44138/sinop-muze-mudurlugu.html) ve [belediye ek hizmet birimi](https://www.sinop.bel.tr/iletisim/?id=2) adresleri yürüyüş rotası örnekleridir. Bunlar okul kayıt bölgesi, mesafe, hizmet alanı veya portföy beyanı içermez. Bilgi Merkezi kontrol listeleri, şirket onayı bekleyen bölge dosyalarından ayrıdır.
 
 Bölge ve mahalle paylaşımlarında yukarıda kaynaklandırılan Sinop Merkez fotoğrafı, hizmetler ve iletişim için ilgili temsili görseller kullanılır. 16 yerel ilanın fiyat, yetki, fotoğraf hakkı ve yayın kontrolleri devam ediyor. Başlık ve açıklama düzenlemesi bu durumları değiştirmez.
+
+### GitHub portföy arşivi
+
+Kullanıcının talebiyle özel depoya 16 kayıt için 167 WebP galeri görseli, 13 eski kapak ve 2 kaynak PNG eklendi. Kaynak dosyalar ve eski kapaklar sitede ayrıca gösterilmez. Bu aktarım ilan doğrulaması, görsel kullanım hakkı veya indeksleme onayı sağlamaz.

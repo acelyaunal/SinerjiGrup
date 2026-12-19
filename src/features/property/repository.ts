@@ -1,5 +1,6 @@
 import "server-only";
 
+import { canPreviewIntake } from "./intake-policy";
 import { supabaseConfig } from "@/lib/supabase/config";
 import { databaseRepository } from "./database-repository";
 import { type Property } from "./model";
@@ -17,9 +18,8 @@ export interface PropertyRepository {
 const pageSize = 6;
 
 async function localProperties() {
-  if (process.env.NODE_ENV !== "development") return [];
-  const { canPreviewIntake, intakeProperties } = await import("./local-intake");
-  return await canPreviewIntake() ? intakeProperties : [];
+  if (!canPreviewIntake()) return [];
+  return (await import("./local-intake")).intakeProperties;
 }
 
 const localRepository: PropertyRepository = {

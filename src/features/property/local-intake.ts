@@ -1,14 +1,4 @@
-import "server-only";
-import { headers } from "next/headers";
-import type { Property } from "./model";
-
-export function isLocalIntakeHost(host: string) {
-  return process.env.NODE_ENV === "development" && /^(?:localhost|127\.0\.0\.1|\[::1\])(?::\d+)?$/.test(host);
-}
-
-export async function canPreviewIntake() {
-  return process.env.NODE_ENV === "development" && isLocalIntakeHost((await headers()).get("host") ?? "");
-}
+import type { Property } from "./model.ts";
 
 type IntakeFields<T> = T extends Property ? Omit<T, "status" | "origin" | "district" | "images"> : never;
 type Intake = IntakeFields<Property> & {

@@ -22,7 +22,10 @@ const config: NextConfig = {
   agentRules: false,
   experimental: { serverActions: { bodySizeLimit: "4mb" } },
   serverExternalPackages: ["pdfkit"],
-  outputFileTracingIncludes: { "/portfoy/\\[slug\\]/brosur": ["./src/styles/fonts/*-pdf.ttf", "./public/media/*"] },
+  outputFileTracingIncludes: {
+    "/api/yerel-portfoy/**": ["./data/ilanlar/*/*.webp"],
+    "/portfoy/\\[slug\\]/brosur": ["./src/styles/fonts/*-pdf.ttf", "./public/media/*"],
+  },
   pageExtensions: process.env.NODE_ENV === "development"
     ? ["dev.tsx", "dev.ts", ...standardPageExtensions]
     : standardPageExtensions,
